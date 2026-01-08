@@ -91,7 +91,7 @@ WHERE years_of_experience > 8;
 # 7
 SELECT customer_id, full_name, phone
 FROM Customers
-WHERE full_name LIKE '%Nguyen%';
+WHERE full_name LIKE 'Nguyen%';
 
 # 8
 SELECT policy_id, start_date, status
